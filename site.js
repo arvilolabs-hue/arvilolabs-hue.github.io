@@ -16,13 +16,30 @@
     });
   }
 
+  // An address with ?lang= keeps its language on the next pages without storing anything.
+  var asked = new URLSearchParams(location.search).has('lang');
+  function carry(lang) {
+    if (!asked) return;
+    var here = new URL(location.href);
+    here.searchParams.set('lang', lang);
+    history.replaceState(null, '', here);
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.origin !== location.origin || a.getAttribute('href')[0] === '#') return;
+      var to = new URL(a.href);
+      to.searchParams.set('lang', lang);
+      a.href = to.href;
+    });
+  }
+
   document.querySelectorAll('[data-set]').forEach(function (button) {
     button.addEventListener('click', function () {
       try { localStorage.setItem('lang', button.dataset.set); } catch (e) {}
       apply(button.dataset.set);
+      carry(button.dataset.set);
     });
   });
   apply(root.dataset.lang);
+  carry(root.dataset.lang);
 
   // Contents list: open on wide screens, folded on phones, and it marks the section being read.
   var details = document.querySelector('.doc details');
