@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arvilolabs-hue.github.io/sitemap.xml
