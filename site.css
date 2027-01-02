@@ -71,6 +71,7 @@ html[data-lang=en] [data-l=es],html[data-lang=es] [data-l=en]{display:none}
 .t-evolune .art{width:90%;right:5%;bottom:12%;mask-image:linear-gradient(#0000 2%,#000 22%,#000 82%,#0000)}
 .tile:hover .art{scale:1.035}.tile:hover h3{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.14em}
 .phone{border-radius:13%/6%;border:7px solid #15100d;background:#15100d}
+.phone.cut{border-bottom:0;border-radius:13% 13% 0 0/6.7% 6.7% 0 0;mask-image:linear-gradient(#000 88%,#0000)}
 .phones{position:absolute;z-index:-1;inset:0}
 .phones .phone{position:absolute;width:264px}.phones .p1{right:58px;top:56px;box-shadow:-18px 30px 60px #7a2c0633}.phones .p0{right:-116px;top:150px;opacity:1}
 .w8.tile .tile-text{max-width:17.5rem;padding:36px}.w8.tile h3{font-size:2.5rem}.w8.tile p{font-size:1.25rem}
@@ -110,7 +111,7 @@ html[data-lang=en] [data-l=es],html[data-lang=es] [data-l=en]{display:none}
 .apphero .art{right:0;top:0;height:100%;width:min(54%,760px);mask-image:linear-gradient(90deg,#0000,#000 38%)}
 .apphero .phones .phone{width:310px}.apphero .phones .p1{right:max(210px,calc(50% - 400px));top:64px}.apphero .phones .p0{right:max(-20px,calc(50% - 640px));top:170px}
 .feats{padding-block:88px}.feats ul{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 72px;margin-top:40px}
-.feats li{padding-top:18px;border-top:3px solid var(--accent)}.feats h3{font-size:1.375rem;font-stretch:112%;margin-bottom:6px}.feats p{color:var(--quiet);max-width:34em}
+.feats li:last-child:nth-child(odd){grid-column:1/-1}.feats li{padding-top:18px;border-top:3px solid var(--accent)}.feats h3{font-size:1.375rem;font-stretch:112%;margin-bottom:6px}.feats p{color:var(--quiet);max-width:34em}
 .shots{overflow-x:auto;scroll-snap-type:x proximity;padding-block:8px 40px;margin-bottom:48px}
 .shots>div{display:flex;gap:32px;width:max-content;padding-inline:max(20px,calc(50vw - 600px))}
 .shots figure{width:264px;scroll-snap-align:center}.shots figcaption{margin-top:16px;color:var(--quiet);font-size:.9688rem;line-height:1.45}
